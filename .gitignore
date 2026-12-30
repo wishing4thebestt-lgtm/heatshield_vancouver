@@ -5,6 +5,7 @@ venv/
 # Python generated files
 __pycache__/
 *.py[cod]
+*.pyc
 
 # Jupyter
 .ipynb_checkpoints/
@@ -44,3 +45,5 @@ frontend/dashboard.json
 .DS_Store
 
 .ruff_cache/
+
+
